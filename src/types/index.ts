@@ -39,6 +39,17 @@ export interface Experience {
   tech: string[];
 }
 
+export type ProjectGroup = "Products" | "Open source" | "Personal" | "Research";
+
+export interface ProjectImage {
+  src: string;
+  width: number;
+  height: number;
+  alt: string;
+  /** cover crops to the frame from the top; contain shows the whole image. */
+  fit: "cover" | "contain";
+}
+
 export interface Project {
   title: string;
   tagline: string;
@@ -46,8 +57,11 @@ export interface Project {
   tech: string[];
   github?: string;
   href?: string;
-  size: "full" | "large" | "small";
+  /** A screenshot; projects with one are shown large at the top of /projects. */
+  image?: ProjectImage;
   highlight?: string;
+  /** Filter group on /projects. */
+  group: ProjectGroup;
   category: string;
   featured?: boolean;
 }
