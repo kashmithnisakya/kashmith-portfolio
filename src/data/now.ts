@@ -1,6 +1,6 @@
 import type { FocusItem } from "@/types";
 
-export const nowUpdated = "November 2026";
+export const nowUpdated = "December 2026";
 
 export const focusItems: FocusItem[] = [
   {
@@ -12,8 +12,14 @@ export const focusItems: FocusItem[] = [
   {
     title: "Flowline",
     description:
-      "Building an AI code review agent, with cost limits and an evaluation set to measure review quality.",
+      "Rebuilding Flowline on neojac, with a coding agent for every role on the team's flow line.",
     href: "https://flowline.so",
+  },
+  {
+    title: "Intercom",
+    description:
+      "Building a self-hosted team chat with calls and a whereabouts board, written in Jac.",
+    href: "https://github.com/kashmithnisakya/intercom",
   },
   {
     title: "jac-scale",
