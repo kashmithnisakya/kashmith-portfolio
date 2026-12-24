@@ -39,9 +39,9 @@ export const projects: Project[] = [
     title: "Flowline",
     tagline: "AI-powered project management platform",
     description:
-      "Lead developer of a Kubernetes-deployed platform that syncs with GitHub and keeps the team board current as issues and pull requests change. Its AI assistant answers questions about the team's work, writes daily standup notes, and turns plain-language requests into tasks.",
-    tech: ["Jac", "LLMs", "Kubernetes", "GitHub API"],
-    github: "https://github.com/kashmithnisakya/flowline",
+      "Lead developer of a Kubernetes-deployed platform that syncs with GitHub and keeps the team board current as issues and pull requests change. Work moves along the team's own flow line, with a coding agent for every role, a roadmap view, and an AI assistant that answers questions about the team's work, writes daily standup notes, and turns plain-language requests into tasks. Now rebuilt on neojac, the new Jac toolchain.",
+    tech: ["Jac", "neojac", "LLM Agents", "PostgreSQL", "Kubernetes"],
+    github: "https://github.com/kashmithnisakya/flowline-neojac",
     href: "https://flowline.so",
     size: "small",
     highlight: "Live",
@@ -92,6 +92,50 @@ export const projects: Project[] = [
     size: "small",
     highlight: "Early development",
     category: "Personal project",
+  },
+  {
+    title: "neojac-deploy",
+    tagline: "Deploy a neojac app to Kubernetes with one command",
+    description:
+      "A community deploy tool that builds a neojac app into a program, packages it as a Docker image, pushes it to a registry, and applies the Kubernetes objects so the pod runs with its Secret and volume. Version 0.1 runs one pod per app and is tested on local kind clusters.",
+    tech: ["Jac", "Kubernetes", "Docker", "kind"],
+    github: "https://github.com/kashmithnisakya/neojac-deploy",
+    size: "small",
+    highlight: "v0.1",
+    category: "Open source",
+  },
+  {
+    title: "Aeris",
+    tagline: "Your air conditioner, in the macOS menu bar",
+    description:
+      "A native SwiftUI menu bar app (about 1 MB, no dependencies) for controlling Samsung SmartThings air conditioners: power, temperature, mode, fan, airflow, schedules, and a turn-off timer. The token is stored in the macOS Keychain, and the app is distributed through its own Homebrew tap.",
+    tech: ["Swift", "SwiftUI", "SmartThings API", "Homebrew"],
+    github: "https://github.com/kashmithnisakya/aeris",
+    href: "https://kashmithnisakya.github.io/aeris/",
+    size: "small",
+    highlight: "brew install",
+    category: "Personal project",
+  },
+  {
+    title: "Intercom",
+    tagline: "Self-hosted team messaging, calls, and a whereabouts board",
+    description:
+      "A small, self-hosted alternative to Slack and Discord for one organization: channels and direct lines, voice and video calls, and a board showing who is available, out, or back next. Messages arrive quietly while you step out, and you get one catch-up summary when you return. Written in Jac on neojac with PostgreSQL, and builds into a single program that serves both the API and the web app.",
+    tech: ["Jac", "neojac", "PostgreSQL", "WebRTC"],
+    github: "https://github.com/kashmithnisakya/intercom",
+    size: "large",
+    highlight: "New",
+    category: "Open source",
+  },
+  {
+    title: "Solace",
+    tagline: "Open-source AI companion for mental and emotional support",
+    description:
+      "A safety-first AI companion that streams caring replies, supports real-time voice calls over WebRTC, and speaks English and Sinhala. Every message goes through two independent risk checks (a keyword screen and an AI screener) that switch it into crisis mode with helplines, and a trained counsellor can join the chat live with the person's consent. It also builds a private issue graph and cites trusted sources such as WHO and NHS guidance.",
+    tech: ["Python", "FastAPI", "OpenAI", "WebRTC"],
+    github: "https://github.com/kashmithnisakya/solace",
+    size: "large",
+    category: "Open source",
   },
   {
     title: "TLite (Tobu Lite)",
